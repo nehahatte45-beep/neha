@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .nav-container {
+            background : linear-gradient(45deg, pink,green,yellow,skyblue);
+            padding: 30px;
+            max-width: 100%;
+            min-width: 100%;
+            margin: 20px;
+            background-size: 200% 200% ;
+            border-radius: 10px ;
+            animation: move 5s ease-in-out infinite, morph 5s ease-in-out;
+            max-width: fit-content;
+            display: flex;
+            place-self: center;
+            text-align: center;
+        
+        }
+
+        @keyframes move {
+            0% {background-position: 0% 50%; }
+            50% {background-position: 100% 50%;}
+            100% { background-position: 0% 50%;}
+        }
+
+        @keyframes morph {
+            0%{border-radius: 0% 50%;}
+            50%{border-radius: 100% 50%;}
+            100%{border-radius: 0% 50%;}
+
+        }
+
+        .images img{
+            width:250px;
+            height: 150px;
+            margin:20px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0px 2px 6px rgb(0,0,0,0.5);
+        }
+
+        
+    </style>
+</head>
+<body>
+   
+  <div class="nav-container">
+    <p class="para-container-">para 1</p>
+    <p class="para-container-">para 2</p>
+    <p class="para-container-">para 3</p>
+    <p class="para-container-">para 3</p>
+    <p class="para-container-">para 3</p>
+    <p class="para-container-">para 3</p>
+    <p class="para-container-">para 3</p>
+    <p class="para-container-">para 3</p>
+    <p class="para-container-">para 3</p>
+  </div>  
+  <div>
+    <marquee>
+        <img src="lucky.jpg" alt="image1">
+        <img src="lucky.jpg" alt="image2">
+        <img src="lucky.jpg" alt="image3">
+        <img src="lucky.jpg" alt="image4">
+        <img src="lucky.jpg" alt="image5">
+    </marquee>
+
+  </div>
+  <style>
+    
+  </style>
+</body>
+
+</html>
